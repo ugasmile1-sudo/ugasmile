@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="description" content="UGA SMILE is a student-led community for pre-health students building healthier rhythms, meaningful friendships, and a life of care in Athens.">
+  <link rel="canonical" href="https://ugasmile.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ugasmile.com/">
+  <meta property="og:title" content="UGA SMILE | Make room for life along the way">
+  <meta property="og:description" content="A student-led community for pre-health students building healthier rhythms, meaningful friendships, and a life of care.">
+  <meta property="og:image" content="https://ugasmile.com/assets/uga-smile-share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Purple smile with UGA SMILE curved around it">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UGA SMILE | Make room for life along the way">
+  <meta name="twitter:description" content="A student-led community for pre-health students building healthier rhythms, meaningful friendships, and a life of care.">
+  <meta name="twitter:image" content="https://ugasmile.com/assets/uga-smile-share.png">
+  <meta name="twitter:image:alt" content="Purple smile with UGA SMILE curved around it">
+  <title>UGA SMILE | Student wellness &amp; service</title>
+  <script>
+    // Clear the section before the browser can restore it during a reload.
+    if (performance.getEntriesByType("navigation")[0]?.type === "reload") {
+      const scrollRestoration = history.scrollRestoration;
+      history.scrollRestoration = "manual";
+      if (location.hash) {
+        const pageUrl = new URL(location.href);
+        pageUrl.hash = "";
+        history.replaceState(history.state, "", pageUrl);
+      }
+      window.addEventListener("pageshow", () => {
+        requestAnimationFrame(() => {
+          window.scrollTo({ top: 0, behavior: "instant" });
+          history.scrollRestoration = scrollRestoration;
+        });
+      }, { once: true });
+    }
+  </script>
+  <link rel="icon" href="assets/smile.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/uga-smile-share.png">
+  <link rel="preload" href="assets/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=inspiration-mobile-layout">
+  <script src="club-config.js?v=finance-chair-application" defer></script>
+  <script src="site.js" defer></script>
+  <script src="ribbon.js?v=smile-motion" defer></script>
+</head>
+<body id="top">
+  <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-smile" viewBox="0 0 24 24">
+      <path d="M4 11.5a8 8 0 0 0 16 0M8 6.5v.1m8-.1v.1" stroke-linecap="round" stroke-width="2.4"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-9"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.6 14.3a8.8 8.8 0 0 1-10.9-10.9 8.8 8.8 0 1 0 10.9 10.9ZM17.5 3v6m-3-3h6"/></symbol>
+    <symbol id="icon-move" viewBox="0 0 24 24"><path d="m2.5 14 4.8-4.8 3.8 3.8L20 4.1m-5.4 0H20v5.4M3.5 20h17"/></symbol>
+    <symbol id="icon-breath" viewBox="0 0 24 24"><path d="M3 8h12a2.5 2.5 0 1 0-2.5-2.5M2 12h17a2.5 2.5 0 1 1-2.5 2.5M4 16h7a2 2 0 1 1-2 2"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 5.8a4.5 4.5 0 0 0-6.4 0L12 8.2 9.6 5.8a4.5 4.5 0 0 0-6.4 6.4l2.4 2.4L12 21l6.4-6.4 2.4-2.4a4.5 4.5 0 0 0 0-6.4Z"/></symbol>
+    <symbol id="icon-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-18 0Zm5 9h8M8 8c-2-2 2-2 0-4m4 4c-2-2 2-2 0-4m4 4c-2-2 2-2 0-4"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2c.4 6.5 3.5 9.6 10 10-6.5.4-9.6 3.5-10 10-.4-6.5-3.5-9.6-10-10 6.5-.4 9.6-3.5 10-10Z"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 5C9 3.5 6 3.5 3 4.5v15c3-1 6-1 9 .5 3-1.5 6-1.5 9-.5v-15c-3-1-6-1-9 .5Zm0 0v15"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M20.5 10.6c0 3.8-3.8 6.9-8.5 6.9-.8 0-1.6-.1-2.4-.3L5 20l.9-4.4a6.2 6.2 0 0 1-2.4-5c0-3.8 3.8-6.9 8.5-6.9s8.5 3.1 8.5 6.9Z"/></symbol>
+    <symbol id="icon-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.2 5.8L8 16l2.2-5.8L16 8Z"/></symbol>
+    <symbol id="icon-wallet" viewBox="0 0 24 24"><path d="M20.5 8V5H5a2 2 0 0 0 0 4h16v11H5a2 2 0 0 1-2-2V7m18 6h-6v4h6"/></symbol>
+    <symbol id="icon-list" viewBox="0 0 24 24"><path d="m3 6 2 2 3-4m2 3h10M3 13l2 2 3-4m2 3h10M3 20h5m2 0h10"/></symbol>
+    <symbol id="icon-megaphone" viewBox="0 0 24 24"><path d="M4 9v6h5l10 4V5L9 9H4Zm5 6 2 6h3l-2-5M9 9v6"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell page-width">
+      <a class="site-brand" href="#top">
+        <span class="brand-mark" data-logo><svg class="icon" aria-hidden="true"><use href="#icon-smile"/></svg></span>
+        <span data-copy="club.name">UGA SMILE</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#inspiration">Inspiration</a>
+        <a href="#pillars">Pillars</a>
+        <a href="#membership">Membership</a>
+        <a href="#events">Events</a>
+        <a href="#little-smiles">Little SMILES</a>
+        <a href="#team">Team</a>
+        <a href="#donate">Donate</a>
+        <a class="button button-dark nav-mobile-join" href="#get-involved">Get involved <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+      </nav>
+      <a class="button button-dark nav-join" href="#get-involved">Get involved <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" hidden>
+        <svg class="icon menu-open-icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon menu-close-icon" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero page-width" aria-labelledby="hero-title">
+      <p class="section-label hero-label" data-copy="hero.eyebrow">Student well-being · Meaningful connection · Community care</p>
+      <div class="hero-stage">
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-wordmark"><span class="hero-wordmark-text" data-copy="club.name">UGA SMILE</span></div>
+          <svg class="smile-ribbon" viewBox="0 0 1180 427" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <defs>
+              <rect id="ribbon-card" x="-60" y="-66" width="120" height="132" rx="16"/>
+              <clipPath id="ribbon-clip"><use href="#ribbon-card"/></clipPath>
+              <g id="tile-sleep">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--lavender)"/>
+                  <circle r="48" fill="none" stroke="var(--paper)" stroke-width="1.6" opacity=".7"/>
+                  <path d="M15-36C-10-35-26-18-26 4c0 23 19 38 41 32A32 32 0 0 1 15-36Z" fill="var(--ink)" transform="rotate(-18)"/>
+                  <path d="M23-21v21m-10-10h20" stroke="var(--lime)" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="33" cy="19" r="3.5" fill="var(--paper)"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-move">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--coral)"/>
+                  <path d="M-69 62 35-69M-43 69 66-69M-12 69 80-48M18 69 80-10" fill="none" stroke="var(--paper)" stroke-width="5" opacity=".72"/>
+                  <path d="M-35 27c8-3 16-11 18-23l4-22 18 1c4 11 9 17 18 20 18 6 29 11 28 23 0 6-7 9-22 9h-59c-12 0-15-4-5-8Z" fill="var(--ink)"/>
+                  <path d="M-10 2 3 5m-9 4 15 3m-43 15h73" stroke="var(--paper)" stroke-width="2.5" stroke-linecap="round"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-breathe">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--mist)"/>
+                  <circle cx="23" cy="-23" r="22" fill="var(--paper)"/>
+                  <g fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round">
+                    <path d="M-45-8c26 10 44 10 63 0 19-10 26-5 31-2"/>
+                    <path d="M-45 9c26 10 44 10 63 0 19-10 26-5 31-2"/>
+                    <path d="M-45 26c26 10 44 10 63 0 19-10 26-5 31-2"/>
+                  </g>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-flower">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--butter)"/>
+                  <path d="M-36 38c28 0 45-10 55-35" fill="none" stroke="var(--ink)" stroke-width="3"/>
+                  <path d="M-14 35c-2-16-10-24-23-25 0 15 8 26 23 25Z" fill="var(--ink)"/>
+                  <path d="M13-15C-11-42 25-53 27-23c26-13 39 19 11 19 13 24-19 33-21 8-25 15-37-16-4-19Z" fill="var(--coral)"/>
+                  <circle cx="24" cy="-10" r="7" fill="var(--ink)"/>
+                  <path d="M-31-31v18m-9-9h18" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-smile">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--lime)"/>
+                  <circle r="45" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+                  <path d="M-19-15v6m38-6v6m-44 9a25 25 0 0 0 50 0" fill="none" stroke="var(--ink)" stroke-width="4.8" stroke-linecap="round"/>
+                  <path d="M-47-37v14m-7-7h14m79 59v16m-8-8h16" stroke="var(--paper)" stroke-width="2.5" stroke-linecap="round"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-journal">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--peach)"/>
+                  <path d="M-40 30V-30q15 0 40 11 25-11 40-11v60Q18 29 0 40q-17-11-40-10Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M0-19v59m-31-55c7 0 14 2 22 6m-22 4c7 0 14 2 22 6m-22 4c7 0 14 2 22 6m18-16c8-4 15-6 22-6m-22 16c8-4 15-6 22-6" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M22-50v15m-7.5-7.5h15" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-connect">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--lavender)"/>
+                  <circle cx="39" cy="22" r="23" fill="var(--lime)"/>
+                  <path d="M31-9C31 7 14 20-8 20l-22 13 4-17C-39 10-45 2-45-9c0-17 17-29 38-29S31-26 31-9Z" fill="var(--ink)"/>
+                  <path d="M-7 3c-6-5-16-11-16-18 0-8 11-11 16-3 5-8 16-5 16 3C9-8-1-2-7 3Z" fill="var(--paper)"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-nourish">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--butter)"/>
+                  <circle cx="-23" cy="-1" r="23" fill="var(--coral)"/>
+                  <circle cx="17" cy="-3" r="18" fill="var(--lavender)"/>
+                  <path d="M16-24c6-15 14-23 25-24 1 15-7 24-25 24Zm-33 1c-2-12-8-19-18-20-1 12 4 18 18 20Z" fill="var(--ink)"/>
+                  <path d="M-53 15H53a53 53 0 0 1-106 0Z" fill="var(--ink)"/>
+                  <path d="M-46 33h92" stroke="var(--paper)" stroke-width="2"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+              <g id="tile-arch">
+                <g clip-path="url(#ribbon-clip)">
+                  <use href="#ribbon-card" fill="var(--mist)"/>
+                  <path d="M-47 65V5a47 47 0 0 1 94 0v60" fill="none" stroke="var(--ink)" stroke-width="6"/>
+                  <path d="M-34 65V5a34 34 0 0 1 68 0v60" fill="none" stroke="var(--paper)" stroke-width="6"/>
+                  <path d="M-21 65V5a21 21 0 0 1 42 0v60" fill="none" stroke="var(--coral)" stroke-width="6"/>
+                  <path d="M0-57v14m-7-7h14" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                <use class="tile-edge" href="#ribbon-card"/>
+              </g>
+            </defs>
+            <path class="ribbon-guide" d="M104 126C261 429 891 457 1075 125" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 7"/>
+            <g class="ribbon-spark" transform="translate(257 63)">
+              <path d="M0-17Q1-1 16 0 1 1 0 17-1 1-16 0-1-1 0-17Z" fill="var(--lavender)"/>
+              <circle cx="31" cy="-14" r="3.5" fill="var(--ink)"/>
+            </g>
+            <g class="ribbon-spark" transform="translate(934 66)">
+              <path d="M0-13v26m-13-13h26m-22-9L9 9m0-18L-9 9" stroke="var(--coral)" stroke-width="3.5" stroke-linecap="round"/>
+            </g>
+          </svg>
+          <div class="ribbon-deck">
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-sleep"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-move"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-breathe"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-flower"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-smile"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-journal"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-connect"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-nourish"/></svg></div></div>
+            <div class="ribbon-slot"><div class="ribbon-tile"><svg class="ribbon-face" viewBox="-63 -69 126 138"><use href="#tile-arch"/></svg></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-intro">
+        <h1 id="hero-title" class="display" data-copy="hero.heading">Make room for life along the way.</h1>
+        <div class="hero-copy">
+          <p data-copy="hero.description">Build a healthier student life through sleep, movement, mindfulness, gratitude, and nourishment, and extend that care to children and families in Athens.</p>
+          <div class="actions">
+            <a class="button button-lime" id="hero-join" href="#get-involved">Get involved <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+            <a class="button button-outline" href="#pillars">Explore the five pillars <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <noscript><p class="noscript-message">Enable JavaScript to see club activities, launch details, and signup availability.</p></noscript>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="page-width about-layout">
+        <div>
+          <p class="section-label"><svg class="icon" aria-hidden="true"><use href="#icon-smile"/></svg> Why SMILE</p>
+          <h2 class="display" id="about-title" data-copy="about.heading"></h2>
+        </div>
+        <div class="about-copy prose">
+          <p data-copy="about.description"></p>
+          <p data-copy="club.mission"></p>
+        </div>
+        <div class="about-note">
+          <span class="note-spark"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></span>
+          <p data-copy="about.refrain"></p>
+          <p data-copy="about.breathingRoom"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section inspiration-section" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="page-width inspiration-layout">
+        <div class="prose inspiration-heading">
+          <p class="section-label"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg> Our inspiration</p>
+          <h2 class="display" id="inspiration-title" data-copy="framework.author">Dr. Laura Vater</h2>
+          <a class="inspiration-portrait" href="https://medicine.iu.edu/blogs/spirit-of-medicine/narrative-medicine-iu-oncologist-uses-storytelling-to-promote-humanism">
+            <img
+              src="https://mc-34647c8d-0ad3-4e6c-832a-7092-cdn.azureedge.net/-/media/blogs/2025/vaterl-headshot_crop.webp?rev=c3662ce38dd847ac90fe0c9e95ff9088"
+              alt="Dr. Laura Vater smiling in a dark blazer"
+              width="900"
+              height="600"
+              loading="lazy"
+              decoding="async">
+            <span>Photo courtesy of IU School of Medicine</span>
+          </a>
+        </div>
+        <div class="prose">
+          <p data-copy="framework.description"></p>
+          <p data-copy="framework.connection"></p>
+          <div class="actions" id="inspiration-links"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section page-width" id="pillars" aria-labelledby="pillars-title">
+      <div class="section-heading heading-split">
+        <div>
+          <p class="section-label">The five pillars</p>
+          <h2 class="display" id="pillars-title" data-copy="pillarsIntro.heading"></h2>
+        </div>
+        <p class="section-intro" data-copy="pillarsIntro.description"></p>
+      </div>
+      <div class="pillar-grid" id="pillar-cards"></div>
+    </section>
+
+    <section class="section membership-section on-dark" id="membership" aria-labelledby="membership-title">
+      <div class="page-width membership-layout">
+        <div class="membership-copy prose">
+          <p class="section-label"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg> Membership &amp; journals</p>
+          <h2 class="display" id="membership-title" data-copy="membership.heading"></h2>
+          <p id="membership-description"></p>
+          <p data-copy="membership.journalDescription"></p>
+          <div class="actions"><a class="button button-lime" href="#get-involved">Get involved <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a></div>
+        </div>
+        <figure class="journal-figure">
+          <img src="assets/gratitude-journal.svg" width="620" height="440" alt="Lavender journal and a pencil on a cream sheet of paper" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section page-width" id="check-in" aria-labelledby="check-in-title">
+      <div class="check-in-layout">
+        <div class="check-in-copy prose">
+          <p class="section-label">Weekly check-in</p>
+          <h2 class="display" id="check-in-title" data-copy="checkIn.heading"></h2>
+          <p data-copy="checkIn.description"></p>
+          <div id="check-in-action" class="actions"></div>
+        </div>
+        <div class="check-in-card" id="check-in-example"></div>
+      </div>
+      <div class="disclosures" id="check-in-rules"></div>
+    </section>
+
+    <section class="section events-section" id="events" aria-labelledby="events-title">
+      <div class="page-width">
+        <div class="section-heading heading-split">
+          <div>
+            <p class="section-label">Events &amp; conversations</p>
+            <h2 class="display" id="events-title" data-copy="eventsIntro.heading"></h2>
+          </div>
+          <p class="section-intro" data-copy="eventsIntro.description"></p>
+        </div>
+        <div class="event-tools" id="event-filters" role="group" aria-label="Filter events" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All events</button>
+          <button type="button" data-filter="wellness" aria-pressed="false">Wellness</button>
+          <button type="button" data-filter="service" aria-pressed="false">Service</button>
+        </div>
+        <p class="visually-hidden" id="event-results" role="status"></p>
+        <div class="event-grid" id="event-cards"></div>
+        <aside class="guest-note" aria-labelledby="guest-title">
+          <span class="note-spark"><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg></span>
+          <div>
+            <h3 id="guest-title">Guest conversations</h3>
+            <p data-copy="eventsIntro.guestThemes"></p>
+            <div id="guest-updates"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section little-section" id="little-smiles" aria-labelledby="little-title">
+      <div class="page-width">
+        <div class="little-layout">
+          <div class="prose">
+            <p class="section-label"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg> Little SMILES</p>
+            <h2 class="display" id="little-title" data-copy="littleSmiles.heading"></h2>
+            <p data-copy="littleSmiles.description"></p>
+            <div id="partner-updates"></div>
+          </div>
+          <img class="little-art" src="assets/little-smiles.svg" width="640" height="430" alt="Illustrated building blocks, a book, and an arch with a smile" loading="lazy">
+        </div>
+        <div class="project-grid" id="service-projects"></div>
+      </div>
+    </section>
+
+    <section class="section page-width" id="team" aria-labelledby="team-title">
+      <div class="section-heading heading-split">
+        <div>
+          <p class="section-label">Leadership</p>
+          <h2 class="display" id="team-title" data-copy="team.heading"></h2>
+        </div>
+        <p class="section-intro" id="team-status"></p>
+      </div>
+      <div class="team-grid" id="team-cards"></div>
+    </section>
+
+    <section class="join-section" id="get-involved" aria-labelledby="join-title">
+      <div class="page-width join-layout">
+        <div class="prose">
+          <p class="section-label">Get involved</p>
+          <h2 class="display" id="join-title" data-copy="involvement.heading"></h2>
+          <p data-copy="involvement.description"></p>
+          <div class="actions" id="interest-action"></div>
+          <div class="link-panel" aria-labelledby="community-links-title">
+            <h3 id="community-links-title">Stay connected</h3>
+            <p>Use the links below to apply, join the conversation, and follow along as SMILE grows.</p>
+            <div class="link-grid" id="community-links"></div>
+          </div>
+        </div>
+        <aside class="support-card prose" aria-labelledby="support-title">
+          <span class="note-spark"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg></span>
+          <h3 id="support-title">Support the club</h3>
+          <p data-copy="involvement.supportDescription"></p>
+          <div id="support-action"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section donate-section" id="donate" aria-labelledby="donate-title">
+      <div class="page-width donate-layout">
+        <div class="prose">
+          <p class="section-label"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg> Why donate</p>
+          <h2 class="display" id="donate-title" data-copy="donations.heading"></h2>
+          <p data-copy="donations.description"></p>
+          <p data-copy="donations.appeal"></p>
+          <div id="donation-action" class="actions"></div>
+        </div>
+        <aside class="donate-card prose" aria-labelledby="donate-card-title">
+          <span class="note-spark"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></span>
+          <h3 id="donate-card-title">What your support can make possible</h3>
+          <ul class="donation-list" id="donation-uses"></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="page-width">
+      <div class="footer-top">
+        <div>
+          <a class="site-brand" href="#top">
+            <span class="brand-mark" data-logo><svg class="icon" aria-hidden="true"><use href="#icon-smile"/></svg></span>
+            <span data-copy="club.name">UGA SMILE</span>
+          </a>
+          <p id="club-status"></p>
+          <div id="contact-links" class="footer-links"></div>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#inspiration">Inspiration</a>
+          <a href="#pillars">Five pillars</a>
+          <a href="#check-in">Weekly check-in</a>
+          <a href="#little-smiles">Little SMILES</a>
+          <a href="#donate">Donate</a>
+          <a href="#get-involved">Get involved</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p id="framework-credit"></p>
+        <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
