@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf7f2"/>
+  <circle cx="1050" cy="86" r="150" fill="#b9a7f2" opacity=".55"/>
+  <circle cx="1100" cy="560" r="190" fill="#d5f36b" opacity=".72"/>
+  <path d="M0 545c210-118 382-42 580-86 214-48 326-156 620-76v247H0Z" fill="#14213d"/>
+  <g transform="translate(94 94) rotate(-12)">
+    <rect width="138" height="138" rx="25" fill="#b9a7f2"/>
+    <circle cx="69" cy="69" r="46" fill="none" stroke="#14213d" stroke-width="5"/>
+    <path d="M45 62v7m48-7v7m-58 18a35 35 0 0 0 68 0" fill="none" stroke="#14213d" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(930 88) rotate(14)">
+    <rect width="120" height="120" rx="22" fill="#f27d72"/>
+    <path d="M26 69h68a34 34 0 0 1-68 0Z" fill="#14213d"/>
+    <path d="M36 38c22 17 29 17 48 0" fill="none" stroke="#faf7f2" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="96" y="338" fill="#14213d" font-family="Arial, sans-serif" font-size="118" font-weight="800" letter-spacing="-7">UGA SMILE</text>
+  <text x="104" y="414" fill="#14213d" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="5">STUDENT WELL-BEING · MEANINGFUL CONNECTION</text>
+  <text x="104" y="486" fill="#faf7f2" font-family="Arial, sans-serif" font-size="34" font-weight="700">Make room for life along the way.</text>
+  <text x="104" y="565" fill="#faf7f2" font-family="Arial, sans-serif" font-size="21" font-weight="400">A student-led wellness and service community in Athens.</text>
+</svg>
