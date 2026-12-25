@@ -303,7 +303,9 @@
     }
     byId("service-projects").append(...littleSmiles.projects.map((project) => infoCard(project, "project-card")));
 
-    const openings = team.roles.filter((role) => role.status === "open").length;
+    const openings = team.roles
+      .filter((role) => role.status === "open")
+      .reduce((total, role) => total + (role.openings ?? 1), 0);
     const teamStatus = byId("team-status");
     if (openings) {
       teamStatus.textContent = `${openings} ${openings === 1 ? "position is" : "positions are"} open.`;
@@ -311,7 +313,7 @@
       if (application) teamStatus.append(" ", link("Apply for an open role", application, "text-link", true));
     } else {
       teamStatus.textContent = team.status === "confirmed"
-        ? "Six roles support the club, its members, and our service in Athens."
+        ? "Our executive team supports the club, its members, and our service in Athens."
         : "Founding team being assembled.";
     }
     const roleCards = team.roles.map((role) => {
@@ -320,7 +322,7 @@
         card.querySelector("h3").after(element("p", "officer-name", role.name));
         if (role.bio) card.append(element("p", "", role.bio));
       } else if (role.status === "open") {
-        card.querySelector("h3").after(statusNote("Open"));
+        card.querySelector("h3").after(statusNote(role.openings > 1 ? `${role.openings} openings` : "Open"));
       }
       return card;
     });

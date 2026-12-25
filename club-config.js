@@ -171,11 +171,11 @@ window.SMILE_CONFIG = {
     status: "confirmed",
     roles: [
       { title: "President", icon: "compass", description: "", status: "confirmed", name: "David Ngo", bio: null },
-      { title: "Vice President of Wellness", icon: "spark", description: "", status: "confirmed", name: "Eric Park", bio: null },
+      { title: "Vice President of Finance & Operations", icon: "wallet", description: "", status: "confirmed", name: "Eric Park", bio: null },
       { title: "Vice President of Marketing & Membership", icon: "megaphone", description: "", status: "confirmed", name: "Sophie Marley", bio: null },
-      { title: "Community Service & Event Chair", icon: "heart", description: "Work with local partners to plan Little SMILES service projects and club events. Organize volunteer sign-ups and make sure everyone has the details and supplies they need.", status: "open", name: null, bio: null },
-      { title: "Fundraising & Philanthropy Chair", icon: "spark", description: "Plan fundraisers that support club activities and Little SMILES. Reach out to potential donors and work with the Finance Chair to track what we raise.", status: "open", name: null, bio: null },
-      { title: "Finance Chair", icon: "wallet", description: "Build the club budget and keep clear records of dues, spending, and receipts. Help the board decide what the club can afford for events, journals, and service projects.", status: "open", name: null, bio: null },
+      { title: "Wellness & Member Experience Chair", icon: "spark", description: "Plan wellness activities and help new members feel welcome. Gather feedback from members and use it to shape meetings and social events.", status: "open", name: null, bio: null },
+      { title: "Community Service & Events Chair", icon: "heart", description: "Work with local partners to plan Little SMILES service projects and club events. Organize volunteer sign-ups and make sure everyone has the details and supplies they need.", status: "open", name: null, bio: null },
+      { title: "Fundraising Co-Chair", icon: "wallet", description: "Work with your co-chair to plan fundraisers for club activities and Little SMILES. Reach out to potential donors and track funds raised with the Vice President of Finance & Operations.", status: "open", openings: 2, name: null, bio: null },
     ],
   },
   donations: {
